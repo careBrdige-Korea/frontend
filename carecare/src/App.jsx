@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import './App.css';
 import Spinner from './components/Spinner';
 import Navbar from './components/Navbar';
 import Header from './components/Header';
